@@ -148,6 +148,9 @@ venv.bak/
 .spyderproject
 .spyproject
 
+# Pytest cache
+.pytest_cache/
+
 # Rope project settings
 .ropeproject
 

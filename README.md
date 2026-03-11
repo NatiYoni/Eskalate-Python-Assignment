@@ -62,3 +62,29 @@ Create `EXPLANATION.md` (max 250 words) containing:
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
+
+
+
+## Running the Tests
+
+### How to run tests locally
+1. Ensure your virtual environment is active (if you are using one).
+2. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the test suite:
+   ```bash
+   pytest -v
+   ```
+
+### How to build and run tests with Docker:
+1. Build the Docker image from the provided Dockerfile:
+   ```bash
+   docker build -t python-assignment .
+   ```
+2. Run the Docker container (which will execute the tests by default):
+   ```bash
+   docker run --rm python-assignment
+   ```
+
